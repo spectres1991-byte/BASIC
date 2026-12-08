@@ -1,0 +1,10 @@
+{
+  "name": "page-demo",
+  "private": true,
+  "workspaces": ["angular"],
+  "scripts": {
+    "dev": "npm run dev -w angular",
+    "start": "npm start -w angular",
+    "build": "npm run build -w angular"
+  }
+}
